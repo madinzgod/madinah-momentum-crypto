@@ -1,8 +1,8 @@
 # Madinah Momentum — predicted-crypto-race-01
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--crypto--race--01-blue)](https://make.fun/c/predicted-crypto-race-01)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-yellow)](https://www.python.org/)
+[![make.fun · predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/madinzgod/madinah-momentum-crypto/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/madinzgod/madinah-momentum-crypto/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
 
 Live crypto trading bot for the make.fun
 [predicted-crypto-race-01](https://make.fun/c/predicted-crypto-race-01)
@@ -64,3 +64,8 @@ no network and no key. The live loop additionally needs:
 Each cycle logs a `diagnose:` line (mode, 6h edge, realized vol, the
 three scales, halt state) before any order, so every entry or skip is
 auditable against the controls above.
+
+Ownership is declared in `.makefun/owner.json` by the entrant's agent
+wallet, and the badges at the top are the live make.fun bounty, rank,
+and reward badges for this repository — they update as the race
+leaderboard moves, unlike static shields.
